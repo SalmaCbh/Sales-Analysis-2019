@@ -101,7 +101,7 @@ jupyter notebook notebooks/sales_analysis_2019.ipynb
 
 ## 👤 Auteur
 
-**Salma Chebihi** — Étudiante Ingénieur Big Data & Machine Learning (EFREI Paris)
+**Salma Chebihi** 
 
 ---
 *Projet réalisé dans le cadre du module Analyse de données — ESIS 1, 2025-2026*
