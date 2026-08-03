@@ -85,7 +85,6 @@ Sales-Analysis-2019/
 ├── data/
 │   └── (fichiers CSV — non inclus, voir section Dataset)
 └── images/
-    ├── revenue_by_month.png
     ├── revenue_by_city.png
     ├── orders_by_hour.png
     └── quantity_by_product.png
