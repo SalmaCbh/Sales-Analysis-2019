@@ -81,7 +81,7 @@ Deux pics identifiés :
 Sales-Analysis-2019/
 ├── README.md
 ├── notebooks/
-│   └── sales_analysis_2019.ipynb
+│   └── Data_Ventes.ipynb
 ├── data/
 │   └── All_Sales_Data.csv
 └── images/
@@ -96,7 +96,7 @@ Sales-Analysis-2019/
 git clone https://github.com/SalmaCbh/Sales-Analysis-2019.git
 cd Sales-Analysis-2019
 pip install pandas matplotlib seaborn
-jupyter notebook notebooks/sales_analysis_2019.ipynb
+jupyter notebook notebooks/Data_Ventes.ipynb
 ```
 
 ## 👤 Auteur
