@@ -20,7 +20,7 @@ Répondre à **4 questions business** à partir de ~186 000 transactions :
 
 ### 1. Nettoyage des données
 - Suppression de **545 valeurs manquantes** (NaN)
-- Suppression de **1 162 lignes dupliquées**
+- Suppression de **264 lignes dupliquées** (après les lignes vides et les en-têtes)
 - Suppression de **355 lignes** contenant les en-têtes répétés ("Order Date" comme valeur)
 - Conversion des types : `Order Date` → datetime, `Quantity Ordered` → int, `Price Each` → float
 
@@ -38,34 +38,34 @@ Répondre à **4 questions business** à partir de ~186 000 transactions :
 ### Meilleur mois de vente
 | Rang | Mois | Revenus |
 |------|------|---------|
-| 1 | Décembre | 4 613 443 $ |
-| 2 | Octobre | 3 736 727 $ |
-| 3 | Avril | 3 390 670 $ |
+| 1 | Décembre | 4 608 296 $ |
+| 2 | Octobre | 3 734 778 $ |
+| 3 | Avril | 3 389 218 $ |
 
-> Décembre domine grâce aux fêtes de fin d'année. Octobre bénéficie du Black Friday et des préparatifs.
-
+> Décembre est le meilleur mois, probablement grâce aux fêtes de fin d'année.
+> 
 ### Ville la plus performante
 | Rang | Ville | Revenus |
 |------|-------|---------|
-| 1 | San Francisco (CA) | 8 262 204 $ |
-| 2 | Los Angeles (CA) | 5 452 571 $ |
-| 3 | New York City (NY) | 4 664 317 $ |
+| 1 | San Francisco (CA) | 8 254 744 $ |
+| 2 | Los Angeles (CA) | 5 448 304 $ |
+| 3 | New York City (NY) | 4 661 867 $ |
 
 > La Californie (SF + LA) représente à elle seule plus de 13,7 M$ — ~60 % du CA total vient des grandes métropoles côtières.
 
 ### Horaires optimaux pour la publicité
 Deux pics identifiés :
-- **19h** : 12 905 commandes (pic maximum)
-- **12h** : 12 587 commandes (pic du midi)
+- **19h** : 12 886 commandes (pic maximum)
+- **12h** : 12 573 commandes (pic du midi)
 
 > Créneaux recommandés : 11h–13h et 18h–20h.
 
 ### Produits les plus vendus (en volume)
 | Rang | Produit | Quantité |
 |------|---------|----------|
-| 1 | AAA Batteries (4-pack) | 31 017 |
-| 2 | AA Batteries (4-pack) | 27 635 |
-| 3 | USB-C Charging Cable | 23 975 |
+| 1 | AAA Batteries (4-pack) | 30 986 |
+| 2 | AA Batteries (4-pack) | 27 615 |
+| 3 | USB-C Charging Cable | 23 931 |
 
 > Les accessoires à bas prix dominent en volume. Les produits haut de gamme (MacBook, moniteurs) génèrent des revenus unitaires plus élevés.
 
